@@ -22,19 +22,19 @@
     "check-notices": "tsx scripts/generate-notices.ts --check"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261121.1",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "hebrew-transliteration": "2.11.0",
     "sql.js": "^1.17.0",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
     "wrangler": "^4.166.0"
   }
 }
